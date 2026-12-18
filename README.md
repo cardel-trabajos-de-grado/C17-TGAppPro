@@ -8,13 +8,17 @@ Aplicación para Android, llamada ITEnglish en su última versión, para practic
 | Autor | Joan Sebastián Díaz Ocampo |
 | Director | Carlos Andrés Delgado Saavedra |
 | Universidad y programa | Universidad del Valle, sede Tuluá. Ingeniería de Sistemas |
-| Año | 2021 |
+| Año | 2021 (la portada del documento dice 2020) |
 | Repositorios del trabajo | [C17-TGAppPro](https://github.com/cardel-trabajos-de-grado/C17-TGAppPro): aplicación para Android |
 | Repositorio original | [joanssebas/TGAppPro](https://github.com/joanssebas/TGAppPro) |
 
 ## De qué trata
 
-El trabajo propone un prototipo de aplicación móvil que apoye en inglés técnico a los estudiantes de último semestre de Ingeniería de Sistemas. La aplicación reúne términos de ingeniería de software en categorías y los trabaja con ejercicios cortos.
+La industria de software pide inglés técnico, y muchos estudiantes terminan la carrera con dificultades en ese idioma. El trabajo desarrolla un prototipo de aplicación para Android que apoya su aprendizaje en el último semestre de Ingeniería de Sistemas.
+
+Los temas salieron de una encuesta a 61 egresados de la sede Cali: el 67,2 % usa el inglés a diario en el trabajo y el 91,8 % recibe manuales o libros de programación en ese idioma. Con esa base se escogieron diez temas de desarrollo de software y se construyó la aplicación con la metodología XP. Los ejercicios cubren habla, escucha, lectura y escritura, con elementos de juego como vidas, monedas y una tabla de posiciones.
+
+La aplicación reúne términos de ingeniería de software en categorías y los trabaja con ejercicios cortos.
 
 ## Ramas
 
@@ -75,8 +79,25 @@ Los pasos salen del código y no se volvieron a probar.
 
 La pronunciación necesita un dispositivo con reconocimiento de voz.
 
+## Resultados
+
+El documento (capítulo 5) reporta una prueba de usabilidad con 29 egresados de Ingeniería de Sistemas:
+
+| Aspecto | Respuestas favorables |
+|---|---|
+| Siete tareas, calificadas con 4 o 5 de comodidad | entre 75,9 % y 93,1 % |
+| La aplicación fue fácil de usar | 93,1 % |
+| Permite abordar las cuatro habilidades del inglés | 86,2 % |
+| Permite practicar vocabulario técnico nuevo | 79,3 % |
+| Está libre de errores | 58,6 % |
+| Calificación general de 4 o 5 | 82,8 % |
+| Recomendaría la aplicación | 86,2 % |
+
+El autor concluye que la aplicación es usable para los egresados. Atribuye los errores a la compatibilidad con algunos teléfonos.
+
 ## Limitaciones
 
+- La prueba recoge la opinión de egresados. No participaron estudiantes de último semestre ni se midió cuánto inglés aprendieron los usuarios.
 - Las preguntas no están en el repositorio, solo en la base de datos del autor.
 - Las direcciones de los audios están escritas en el código. No se comprobó si siguen activas.
 - El ejercicio de pronunciación exige que el texto reconocido sea idéntico a la frase.
