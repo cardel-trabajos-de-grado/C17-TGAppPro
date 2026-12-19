@@ -11,6 +11,7 @@ Aplicación para Android, llamada ITEnglish en su última versión, para practic
 | Año | 2021 (la portada del documento dice 2020) |
 | Repositorios del trabajo | [C17-TGAppPro](https://github.com/cardel-trabajos-de-grado/C17-TGAppPro): aplicación para Android |
 | Repositorio original | [joanssebas/TGAppPro](https://github.com/joanssebas/TGAppPro) |
+| Versión en línea | https://cardel-trabajos-de-grado.github.io/C17-itenglish-web/ |
 
 ## De qué trata
 
